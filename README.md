@@ -100,11 +100,13 @@ A database-driven framework for Scope 3 carbon emission auditing and dynamic log
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arnavdubey198&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://<your-stats-host>/api?username=arnavdubey198&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnavdubey198&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://<your-stats-host>/api/top-langs/?username=arnavdubey198&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=arnavdubey198&theme=tokyonight&hide_border=true" />
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=arnavdubey198&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
