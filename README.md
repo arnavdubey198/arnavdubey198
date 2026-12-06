@@ -120,24 +120,24 @@ A database-driven framework for Scope 3 carbon emission auditing and dynamic log
 
 ---
 
-## 🤝 Let's Connect
+
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/arnavdubey24/">
-  <img src="https://img.shields.io/badge/LinkedIn-Arnav%20Dubey-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:dubeyarnav2023@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Arnav%20Dubey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/arnavdubey198">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-arnavdubey198-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my GitHub profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
 
 </div>
+
