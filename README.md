@@ -94,21 +94,6 @@ A database-driven framework for Scope 3 carbon emission auditing and dynamic log
 - Composite B-Tree indexing for query optimization.
 - Route evaluation based on cost, delivery time and carbon emissions.
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://<your-stats-host>/api?username=arnavdubey198&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-
-<img height="165" src="https://<your-stats-host>/api/top-langs/?username=arnavdubey198&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=arnavdubey198&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
 
 ---
 
